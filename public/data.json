@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:07:03Z",
+  "updated": "2026-12-25T22:03:28Z",
   "count": 120,
   "stocks": [
     {
@@ -4105,14 +4105,14 @@
     {
       "ticker": "PM",
       "price": 184.37,
-      "change_pct": 0.272,
+      "change_pct": 1.152,
       "score": 2,
-      "rsi": 48.1,
-      "rsi_avg3": 46.7,
-      "macd": -2.5062,
-      "signal": -3.1415,
-      "histogram": 0.6353,
-      "sma90": 191.35,
+      "rsi": 50.7,
+      "rsi_avg3": 47.6,
+      "macd": -2.3564,
+      "signal": -3.0886,
+      "histogram": 0.7322,
+      "sma90": 189.7,
       "signals": {
         "rsi_oversold": 0,
         "macd_crossover": 0,
